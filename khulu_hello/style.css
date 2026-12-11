@@ -1,0 +1,5 @@
+/* khulu_hello - cosmetic only. The page reads correctly without this file. */
+.khulu-hello .khulu-hello-head {
+    border-left: 4px solid #EE1916;
+    padding-left: 12px;
+}
